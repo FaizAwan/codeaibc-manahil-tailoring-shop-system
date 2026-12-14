@@ -2,26 +2,27 @@
    StitchPK — shared stylesheet for the public marketing site.
    Design tokens (CSS variables) keep colours, spacing and type
    consistent on every page. Mobile-first, no CSS frameworks.
+   Theme: modern indigo SaaS with a warm orange accent.
    ============================================================ */
 
 /* ---------- Design tokens ---------- */
 :root {
-  --primary: #0f6b5f;        /* deep teal — trust, craft */
-  --primary-dark: #0a4c44;
-  --primary-light: #e2f2ef;
-  --accent: #d98324;         /* warm amber — thread/craft */
-  --accent-soft: #fbeedd;
-  --bg: #fbfaf7;             /* warm off-white */
+  --primary: #4338ca;        /* deep indigo — trust, software */
+  --primary-dark: #312e81;
+  --primary-light: #e0e7ff;
+  --accent: #ea580c;         /* warm orange — energy, craft */
+  --accent-soft: #ffedd5;
+  --bg: #f5f6fa;             /* cool off-white */
   --surface: #ffffff;
-  --text: #1d2a28;
-  --muted: #5b6b68;
-  --border: #e3e1da;
-  --success: #1e7d3c;
-  --error: #b3261e;
+  --text: #1e1b3a;
+  --muted: #5d6470;
+  --border: #e4e6f0;
+  --success: #15803d;
+  --error: #dc2626;
   --radius: 12px;
   --radius-sm: 8px;
-  --shadow-sm: 0 1px 2px rgba(29, 42, 40, .06), 0 2px 8px rgba(29, 42, 40, .06);
-  --shadow-md: 0 4px 12px rgba(29, 42, 40, .10), 0 12px 32px rgba(29, 42, 40, .08);
+  --shadow-sm: 0 1px 2px rgba(30, 27, 58, .06), 0 2px 8px rgba(30, 27, 58, .06);
+  --shadow-md: 0 4px 12px rgba(30, 27, 58, .10), 0 12px 32px rgba(30, 27, 58, .08);
   --space-1: .25rem; --space-2: .5rem; --space-3: 1rem; --space-4: 1.5rem;
   --space-5: 2.5rem; --space-6: 4rem;
   --font-body: "Inter", system-ui, -apple-system, sans-serif;
@@ -79,7 +80,7 @@ a:hover { color: var(--primary-dark); }
 
 /* ---------- Header / nav ---------- */
 .site-header {
-  position: sticky; top: 0; z-index: 50; background: rgba(251, 250, 247, .92);
+  position: sticky; top: 0; z-index: 50; background: rgba(245, 246, 250, .92);
   backdrop-filter: blur(8px); border-bottom: 1px solid var(--border);
 }
 .nav-row { display: flex; align-items: center; gap: var(--space-3); min-height: 68px; }
@@ -118,7 +119,7 @@ body.nav-open .main-nav {
 .hero-grid { display: grid; gap: var(--space-5); align-items: center; }
 @media (min-width: 960px) { .hero-grid { grid-template-columns: 1.15fr .85fr; } }
 .eyebrow {
-  display: inline-block; background: var(--accent-soft); color: #8a5410; font-weight: 600;
+  display: inline-block; background: var(--accent-soft); color: #9a3412; font-weight: 600;
   font-size: .85rem; padding: .3rem .8rem; border-radius: 999px; margin-bottom: var(--space-3);
 }
 .lead { font-size: clamp(1.05rem, 1rem + .4vw, 1.2rem); color: var(--muted); max-width: 60ch; }
@@ -129,7 +130,7 @@ body.nav-open .main-nav {
 
 /* Mock app window in hero */
 .mock-window { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-md); overflow: hidden; }
-.mock-bar { display: flex; gap: .4rem; padding: .7rem .9rem; border-bottom: 1px solid var(--border); background: #f4f2ec; }
+.mock-bar { display: flex; gap: .4rem; padding: .7rem .9rem; border-bottom: 1px solid var(--border); background: #eef0f8; }
 .mock-bar span { width: 10px; height: 10px; border-radius: 50%; background: var(--border); }
 .mock-bar span:first-child { background: var(--accent); }
 .mock-body { padding: var(--space-3); display: grid; gap: .6rem; }
@@ -139,8 +140,8 @@ body.nav-open .main-nav {
 .mock-kpis small { color: var(--muted); }
 .mock-row { display: flex; justify-content: space-between; align-items: center; padding: .6rem .7rem; border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: .92rem; }
 .mock-row em { font-style: normal; font-weight: 600; font-size: .8rem; padding: .15rem .6rem; border-radius: 999px; background: var(--primary-light); color: var(--primary-dark); }
-.mock-row em.warn { background: var(--accent-soft); color: #8a5410; }
-.mock-row em.ok { background: #e3f3e7; color: var(--success); }
+.mock-row em.warn { background: var(--accent-soft); color: #9a3412; }
+.mock-row em.ok { background: #dcfce7; color: var(--success); }
 
 /* ---------- Sections ---------- */
 .section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
@@ -148,7 +149,7 @@ body.nav-open .main-nav {
 .section-sub { color: var(--muted); max-width: 55ch; margin-bottom: var(--space-5); }
 .page-hero { padding: clamp(2.5rem, 6vw, 4.5rem) 0; background: var(--primary); color: #fff; }
 .page-hero h1 { color: #fff; }
-.page-hero .lead { color: #d7e8e4; }
+.page-hero .lead { color: #d5d9f5; }
 
 /* ---------- Feature cards & rows ---------- */
 .feature-grid { display: grid; gap: var(--space-3); }
@@ -196,7 +197,7 @@ body.nav-open .main-nav {
 .pricing-list li { padding-left: 1.6rem; position: relative; }
 .pricing-list li::before {
   content: ""; position: absolute; left: 0; top: .5em; width: 1rem; height: 1rem;
-  background: no-repeat center / contain url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="%230f6b5f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+  background: no-repeat center / contain url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="%234338ca" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>');
 }
 .muted-note { color: var(--muted); font-size: .95rem; }
 .pay-grid { display: grid; gap: var(--space-3); }
@@ -217,7 +218,7 @@ body.nav-open .main-nav {
   border-radius: var(--radius-sm); background: #fff; color: var(--text); width: 100%;
   transition: border-color .2s ease-out, box-shadow .2s ease-out;
 }
-.field input:hover, .field textarea:hover { border-color: #c9c6bd; }
+.field input:hover, .field textarea:hover { border-color: #c3c7dd; }
 .field input:focus-visible, .field textarea:focus-visible {
   outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-light);
 }
@@ -232,11 +233,11 @@ body.nav-open .main-nav {
 .cta-band { background: var(--primary-dark); color: #fff; }
 .cta-inner { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; justify-content: space-between; }
 .cta-inner h2 { color: #fff; }
-.cta-inner p { color: #cfe2de; margin: 0; }
-.site-footer { background: #12211f; color: #c8d6d3; padding: var(--space-5) 0; font-size: .95rem; }
+.cta-inner p { color: #c7cbe8; margin: 0; }
+.site-footer { background: #1e1b4b; color: #b9bde4; padding: var(--space-5) 0; font-size: .95rem; }
 .footer-grid { display: grid; gap: var(--space-4); }
 @media (min-width: 760px) { .footer-grid { grid-template-columns: 1.2fr 1fr 1fr; } }
-.site-footer a { color: #c8d6d3; display: block; padding: .2rem 0; text-decoration: none; }
+.site-footer a { color: #b9bde4; display: block; padding: .2rem 0; text-decoration: none; }
 .site-footer a:hover { color: #fff; text-decoration: underline; }
 .prose-grid { display: grid; gap: var(--space-4); max-width: 860px; }
 .prose-grid article { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-4); box-shadow: var(--shadow-sm); }

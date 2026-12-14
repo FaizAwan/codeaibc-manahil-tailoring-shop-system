@@ -1,15 +1,16 @@
 /* ============================================================
    StitchPK — app (logged-in) stylesheet. Reuses the same design
    tokens as the public site for one consistent identity.
+   Theme: modern indigo SaaS with a warm orange accent.
    ============================================================ */
 :root {
-  --primary: #0f6b5f; --primary-dark: #0a4c44; --primary-light: #e2f2ef;
-  --accent: #d98324; --accent-soft: #fbeedd;
-  --bg: #f4f3ee; --surface: #ffffff; --text: #1d2a28; --muted: #5b6b68;
-  --border: #e3e1da; --success: #1e7d3c; --error: #b3261e;
+  --primary: #4338ca; --primary-dark: #312e81; --primary-light: #e0e7ff;
+  --accent: #ea580c; --accent-soft: #ffedd5;
+  --bg: #f5f6fa; --surface: #ffffff; --text: #1e1b3a; --muted: #5d6470;
+  --border: #e4e6f0; --success: #15803d; --error: #dc2626;
   --radius: 12px; --radius-sm: 8px;
-  --shadow-sm: 0 1px 2px rgba(29,42,40,.06), 0 2px 8px rgba(29,42,40,.06);
-  --shadow-md: 0 4px 12px rgba(29,42,40,.10), 0 12px 32px rgba(29,42,40,.08);
+  --shadow-sm: 0 1px 2px rgba(30,27,58,.06), 0 2px 8px rgba(30,27,58,.06);
+  --shadow-md: 0 4px 12px rgba(30,27,58,.10), 0 12px 32px rgba(30,27,58,.08);
   --font-body: "Inter", system-ui, sans-serif;
   --font-display: "Fraunces", Georgia, serif;
 }
@@ -25,14 +26,14 @@ a { color: var(--primary); }
 /* ----- Shell: sidebar + main ----- */
 .app-shell { display: flex; min-height: 100vh; }
 .sidebar {
-  width: 240px; flex-shrink: 0; background: var(--primary-dark); color: #cfe2de;
+  width: 240px; flex-shrink: 0; background: var(--primary-dark); color: #b9bde4;
   padding: 1.25rem 1rem; display: flex; flex-direction: column; gap: 1.25rem;
 }
 .side-brand { display: flex; align-items: center; gap: .5rem; color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; margin: 0; }
 .side-brand svg { color: var(--accent); }
 .sidebar nav { display: flex; flex-direction: column; gap: .25rem; }
 .sidebar nav a {
-  color: #cfe2de; text-decoration: none; padding: .65rem .8rem; border-radius: var(--radius-sm);
+  color: #b9bde4; text-decoration: none; padding: .65rem .8rem; border-radius: var(--radius-sm);
   font-weight: 500; transition: background .2s ease-out, color .2s ease-out; min-height: 44px;
   display: flex; align-items: center;
 }
@@ -68,7 +69,7 @@ a { color: var(--primary); }
 .btn-outline { border-color: var(--primary); color: var(--primary); background: transparent; }
 .btn-outline:hover { background: var(--primary-light); }
 .btn-danger { background: var(--error); color: #fff; }
-.btn-danger:hover { background: #8f1d17; }
+.btn-danger:hover { background: #b91c1c; }
 .btn-sm { padding: .35rem .7rem; min-height: 36px; font-size: .85rem; }
 .btn-block { width: 100%; }
 .btn[disabled] { opacity: .55; cursor: not-allowed; }
@@ -83,13 +84,13 @@ a { color: var(--primary); }
 .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow-sm); }
 table { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 640px; }
 th, td { text-align: left; padding: .7rem .85rem; border-bottom: 1px solid var(--border); vertical-align: top; }
-th { background: #f7f6f1; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
-tbody tr:hover { background: #fbfaf7; }
+th { background: #f3f4fb; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+tbody tr:hover { background: #f8f9fd; }
 tbody tr:last-child td { border-bottom: none; }
 .badge { display: inline-block; font-size: .78rem; font-weight: 600; padding: .18rem .6rem; border-radius: 999px; background: var(--primary-light); color: var(--primary-dark); }
-.badge.warn { background: var(--accent-soft); color: #8a5410; }
-.badge.ok { background: #e3f3e7; color: var(--success); }
-.badge.err { background: #fbe4e2; color: var(--error); }
+.badge.warn { background: var(--accent-soft); color: #9a3412; }
+.badge.ok { background: #dcfce7; color: var(--success); }
+.badge.err { background: #fee2e2; color: var(--error); }
 .empty { padding: 2rem; text-align: center; color: var(--muted); }
 
 /* ----- Forms ----- */
@@ -113,8 +114,8 @@ tbody tr:last-child td { border-bottom: none; }
   border-radius: var(--radius-sm); min-width: 0; flex: 1 1 200px;
 }
 .alert { padding: .8rem 1rem; border-radius: var(--radius-sm); margin-bottom: 1rem; font-weight: 500; }
-.alert.ok { background: #e3f3e7; color: var(--success); border: 1px solid #bcd9c4; }
-.alert.err { background: #fbe4e2; color: var(--error); border: 1px solid #f0c4c0; }
+.alert.ok { background: #dcfce7; color: var(--success); border: 1px solid #a7dcb8; }
+.alert.err { background: #fee2e2; color: var(--error); border: 1px solid #f3b8b8; }
 .actions { display: flex; gap: .4rem; flex-wrap: wrap; }
 
 /* ----- Auth pages ----- */
