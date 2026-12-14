@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /php/
+Disallow: /config/
+
+Sitemap: https://stitchpk.example.com/sitemap.xml
