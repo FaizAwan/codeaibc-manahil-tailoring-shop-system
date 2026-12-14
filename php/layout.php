@@ -18,6 +18,7 @@ function app_header(string $title, array $user): void {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title><?= e($title) ?> — StitchPK</title>
 <meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -30,7 +31,7 @@ function app_header(string $title, array $user): void {
 <div class="app-shell">
   <aside class="sidebar" id="sidebar">
     <p class="brand side-brand">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4l8 6 8-6M4 4v16M20 4v16M12 10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="9" fill="currentColor" opacity=".18"/><path d="M9 23.5 22.5 9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="22" cy="10" r="1.7" stroke="currentColor" stroke-width="1.5"/><path d="M20.6 12.2C14.5 14 11 17.5 10.4 23" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="1.5 3.5"/></svg>
       StitchPK
     </p>
     <nav aria-label="App navigation">
